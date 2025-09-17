@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html><head><meta name="GCD" content="YTk3ODQ3ZWZhN2I4NzZmMzBkNTEwYjJld77b3d6fd365a573c0b89590cee188af"/>
+  <meta charset="utf-8">
+  <title>уцв</title>
+  <meta name="generator" content="Google Web Designer 16.4.0.0711">
+  <link href="gwdvideo_style.css" rel="stylesheet" data-version="19" data-exports-type="gwd-video">
+  <link href="gwdhotspot_style.css" rel="stylesheet" data-version="2" data-exports-type="gwd-hotspot">
+  <link href="gwdimage_style.css" rel="stylesheet" data-version="17" data-exports-type="gwd-image">
+  <style id="gwd-text-style">p {
+    margin: 0px;
+}
+h1 {
+    margin: 0px;
+}
+h2 {
+    margin: 0px;
+}
+h3 {
+    margin: 0px;
+}</style>
+  <style>html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0px;
+}
+body {
+    background-color: transparent;
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+    -moz-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+    perspective: 1400px;
+    -webkit-perspective: 1400px;
+    -moz-perspective: 1400px;
+    transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+    -moz-transform-style: preserve-3d;
+}
+body * {
+    transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+    -moz-transform-style: preserve-3d;
+}
+.gwd-video-ezko {
+    position: absolute;
+    left: 0px;
+    width: 450px;
+    height: 800px;
+    top: -112px;
+    transform: translate3d(-63px, 0px, 0px) scale3d(0.720881, 0.720881, 1);
+    -webkit-transform: translate3d(-63px, 0px, 0px) scale3d(0.720881, 0.720881, 1);
+    -moz-transform: translate3d(-63px, 0px, 0px) scale3d(0.720881, 0.720881, 1);
+}</style>
+  <script data-source="gwd_webcomponents_v1_min.js" data-version="2" data-exports-type="gwd_webcomponents_v1" src="gwd_webcomponents_v1_min.js"></script>
+  <script data-source="gwdvideo_min.js" data-version="19" data-exports-type="gwd-video" src="gwdvideo_min.js"></script>
+  <script data-source="gwdcuepoint_min.js" data-version="2" data-exports-type="gwd-cuepoint" src="gwdcuepoint_min.js"></script>
+  <script data-source="gwdhotspot_min.js" data-version="2" data-exports-type="gwd-hotspot" src="gwdhotspot_min.js"></script>
+  <script data-source="gwdimage_min.js" data-version="17" data-exports-type="gwd-image" src="gwdimage_min.js"></script>
+  <script type="text/javascript" gwd-events="support" src="gwd-events-support.1.0.js"></script>
+  <script type="text/javascript" gwd-events="handlers">
+    window.gwd = window.gwd || {};
+    gwd.myButtonClick = function(event) {
+      000
+    };
+    gwd.kliko = function(event) {
+      var video = document.getElementById('myVideo'); // ID видео
+      if (!window.segmentStep) window.segmentStep = 0; // шаг по кликам
+      function playSegment(start, end) {
+        video.currentTime = start;
+        video.play();
+        var watcher = setInterval(function() {
+          if (video.currentTime >= end) {
+            video.pause();
+            clearInterval(watcher);
+          }
+        }, 50);
+      }
+      if (window.segmentStep === 0) {
+        playSegment(0, 0.3);
+        window.segmentStep = 1;
+      } else if (window.segmentStep === 1) {
+        playSegment(0.3, 6);
+        window.segmentStep = 2;
+      } else if (window.segmentStep === 2) {
+        playSegment(6, 10);
+        window.segmentStep = 0; // цикл по кругу
+      }
+    };
+    gwd.fds = function(event) {
+      var video = document.getElementById('gwd-video_1'); // компонент видео
+      if (!window.segmentStep) window.segmentStep = 0; // шаг по кликам
+      function playSegment(start, end) {
+        video.currentTime = start;
+        video.play();
+        var watcher = setInterval(function() {
+          if (video.currentTime >= end) {
+            video.pause();
+            clearInterval(watcher);
+          }
+        }, 50);
+      }
+      // Логика шагов
+      if (window.segmentStep === 0) {
+        playSegment(0, 0.3);
+        window.segmentStep = 1;
+      } else if (window.segmentStep === 1) {
+        playSegment(0.3, 6);
+        window.segmentStep = 2;
+      } else if (window.segmentStep === 2) {
+        playSegment(6, 10);
+        window.segmentStep = 0; // возвращаемся к первому шагу (цикл)
+      }
+    };
+    gwd.new = function(event) {
+      // ID видео (например, gwd-video_1 или "chicken")
+      var video = document.getElementById('chicken');
+      if (!window.cueStep) window.cueStep = 0; // шаг по кликам
+      // массив ключевых точек (секунды)
+      var cuePoints = [
+        3.07, // cue_point_1
+        4.07, // cue_point_2
+        6.96, // cue_point_3
+        8.10, // cue_point_4
+        9.23, // cue_point_5
+        10.36, // cue_point_6
+        11.43, // cue_point_7
+        12.49, // cue_point_8
+        14.05, // cue_point_9
+        16.61 // cue_point_10
+      ];
+      // функция воспроизведения между двумя метками
+      function playBetween(start, end) {
+        video.currentTime = start;
+        video.play();
+        var watcher = setInterval(function() {
+          if (video.currentTime >= end) {
+            video.pause();
+            clearInterval(watcher);
+          }
+        }, 50);
+      }
+      // логика: берём текущий шаг → играем от cue[i] до cue[i+1]
+      if (window.cueStep < cuePoints.length - 1) {
+        playBetween(cuePoints[window.cueStep], cuePoints[window.cueStep + 1]);
+        window.cueStep++;
+      } else {
+        // если дошли до конца → обнуляем (цикл)
+        window.cueStep = 0;
+      }
+    };
+  </script>
+  <script type="text/javascript" gwd-events="registration">
+    // Код для обработки событий в Google Web Designer
+    // Этот блок скрипта создается автоматически, не изменяйте его.
+    gwd.actions.events.registerEventHandlers = function(event) {
+      gwd.actions.events.addHandler('hotspot_1', 'click', gwd.new, false);
+    };
+    gwd.actions.events.deregisterEventHandlers = function(event) {
+      gwd.actions.events.removeHandler('hotspot_1', 'click', gwd.new, false);
+    };
+    document.addEventListener("DOMContentLoaded", gwd.actions.events.registerEventHandlers);
+    document.addEventListener("unload", gwd.actions.events.deregisterEventHandlers);
+  </script>
+</head>
+
+<body class="htmlNoPages" id="myVideo">
+  <gwd-video id="chicken" sources="GAME_CHICKEN_2_best_AM.mp4" class="gwd-video-ezko">
+    <gwd-cuepoint time="3.07" id="cue_point_1"></gwd-cuepoint>
+    <gwd-cuepoint time="4.07" id="cue_point_2"></gwd-cuepoint>
+    <gwd-cuepoint time="6.96" id="cue_point_3"></gwd-cuepoint>
+    <gwd-cuepoint time="8.1" id="cue_point_4"></gwd-cuepoint>
+    <gwd-cuepoint time="9.23" id="cue_point_5"></gwd-cuepoint>
+    <gwd-cuepoint time="10.36" id="cue_point_6"></gwd-cuepoint>
+    <gwd-cuepoint time="11.43" id="cue_point_7"></gwd-cuepoint>
+    <gwd-cuepoint time="12.49" id="cue_point_8"></gwd-cuepoint>
+    <gwd-cuepoint time="14.05" id="cue_point_9"></gwd-cuepoint>
+    <gwd-cuepoint time="16.61" id="cue_point_10"></gwd-cuepoint>
+    <gwd-hotspot left="51.1%" top="82.5%" width="40.3%" height="9.7%" id="hotspot_1" hide-time="25">
+      <gwd-image source="______________2025-08-30_124749.png" scaling="cover"></gwd-image>
+    </gwd-hotspot>
+  </gwd-video>
+
+
+</body></html>
